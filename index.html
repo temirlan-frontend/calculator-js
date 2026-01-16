@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <title>Калькулятор</title>
+  </head>
+  <body class="bg-dark text-light">
+    <div class="container w-50 p-5">
+      <h1>Калькулятор</h1>
+      <input type="number" class="form-control" id="input1" />
+      <span class="text-center">
+        <p class="p-1 m-0" id="calc"></p>
+      </span>
+      <input type="number" class="form-control mb-2" id="input2" />
+      <div class="d-flex mb-2 justify-between">
+        <button class="btn btn-success flex-grow-1 mx-2" id="plus">+</button>
+        <button class="btn btn-danger flex-grow-1 mx-2" id="minus">-</button>
+        <button class="btn btn-warning flex-grow-1 mx-2" id="multiply">
+          x
+        </button>
+        <button class="btn btn-primary flex-grow-1 mx-2" id="divide">/</button>
+        <button class="btn btn-secondary flex-grow-1 mx-2" id="deleteAll">
+          AC
+        </button>
+      </div>
+      <button class="btn btn-outline-info w-100 mb-2" id="submit">
+        Вычислить
+      </button>
+      <div class="text-bg-light p-3 text-center">
+        <h4>Результат:</h4>
+        <p id="result" class="mb-0"></p>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+    <script src="theory.js"></script>
+  </body>
+</html>
